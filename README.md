@@ -5,4 +5,4 @@
 - الموقع: https://salimmedhat.github.io/sahibak-alquran/
 - التطبيق: sahibak-alquran-1.0.apk (أندرويد)
 
-صنعه سليم مدحت · صلي على النبي.
+صنعه محمد أحمد درهوس (المعروف بـ موعظة) وسليم مدحت.
