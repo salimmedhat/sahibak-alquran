@@ -1,10 +1,10 @@
 {
-  "name": "أنا صاحبك القرآن — قرآن وتفسير",
+  "name": "أنا صاحبك القرآن",
   "short_name": "صاحبك القرآن",
   "description": "قرآن كريم بالرسم العثماني مع التفسير والتلاوة آية بآية",
   "lang": "ar",
   "dir": "rtl",
-  "start_url": "./",
+  "start_url": "app.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
